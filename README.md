@@ -1,8 +1,4 @@
-Perfect 👍 — below is your **ready-to-paste GitHub README content** for your **Ola Power BI Dashboard**, written in the same professional style as your BMW project.
 
-You can copy directly into your README.
-
----
 
 # 🚕 Ola Ride Analytics Dashboard
 
@@ -207,7 +203,7 @@ Analyzes relationship between ride distance and revenue across ride types.
 ## 8. Screenshots / Demo
 
 📷 **Dashboard Preview**
-([Insert your Power BI dashboard image here])
+(https://github.com/Vikrant123-vik/Power-BI-Dashboard-Ola-Ride-Analytics-/blob/main/Snapshot%20of%20PowerBI%20Dashboard%20Page%201.png)])
 
 
 
