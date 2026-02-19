@@ -203,8 +203,9 @@ Analyzes relationship between ride distance and revenue across ride types.
 ## 8. Screenshots / Demo
 
 📷 **Dashboard Preview**
-(https://github.com/Vikrant123-vik/Power-BI-Dashboard-Ola-Ride-Analytics-/blob/main/Snapshot%20of%20PowerBI%20Dashboard%20Page%201.png)])
+('https://github.com/Vikrant123-vik/Power-BI-Dashboard-Ola-Ride-Analytics-/blob/main/Snapshot%20of%20PowerBI%20Dashboard%20Page%201.png')
+('https://github.com/Vikrant123-vik/Power-BI-Dashboard-Ola-Ride-Analytics-/blob/main/Snapshot%20of%20PowerBI%20Dashboard%20Page%202.png')
 
 
 
-Just say the word 🚀
+
